@@ -1,0 +1,128 @@
+.gallery {
+  padding: 48px 24px 56px;
+  max-width: 1280px;
+  margin: 0 auto;
+  background: #1a1a1a;
+}
+
+.gallery__title {
+  font-size: clamp(22px, 4vw, 28px);
+  font-weight: 700;
+  color: #fbfbfb;
+  margin: 0 0 28px;
+  text-align: center;
+}
+
+.gallery__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.gallery__item {
+  position: relative;
+  flex: 0 0 calc((100% - 56px) / 5);
+  max-width: calc((100% - 56px) / 5);
+  aspect-ratio: 5 / 4;
+  padding: 0;
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #2a2a2a;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.gallery__item:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.gallery__img {
+  object-fit: cover;
+}
+
+/* Lightbox — на весь экран */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 48px;
+  box-sizing: border-box;
+}
+
+.lightbox__close {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 32px;
+  line-height: 1;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10000;
+  transition: background 0.2s;
+}
+
+.lightbox__close:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.lightbox__content {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  aspect-ratio: 16 / 10;
+  max-height: 85vh;
+  cursor: default;
+}
+
+.lightbox__img {
+  object-fit: contain;
+}
+
+/* Планшет: меньше колонок */
+@media (max-width: 1100px) {
+  .gallery__item {
+    flex-basis: calc((100% - 42px) / 4);
+    max-width: calc((100% - 42px) / 4);
+  }
+}
+
+@media (max-width: 768px) {
+  .gallery__grid {
+    gap: 10px;
+  }
+
+  .gallery__item {
+    flex-basis: calc((100% - 20px) / 3);
+    max-width: calc((100% - 20px) / 3);
+  }
+
+  .gallery {
+    padding: 2px;
+  }
+}
+
+@media (max-width: 520px) {
+  .gallery__item {
+    flex-basis: calc((100% - 10px) / 2);
+    max-width: calc((100% - 10px) / 2);
+  }
+
+  .lightbox__content {
+    max-height: 75vh;
+  }
+}

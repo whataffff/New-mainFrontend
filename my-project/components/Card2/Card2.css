@@ -1,0 +1,187 @@
+
+.cards-container {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.cards-container .product-card {
+  width: 100%;
+  max-width: 370px;
+  height: auto;
+  box-sizing: border-box;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.16);
+  background: transparent;
+  border-radius: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.cards-container .product-image-wrapper {
+  width: 100%;
+  height: 320px;
+  position: relative;
+  overflow: hidden;
+}
+
+.cards-container .product-image {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  object-fit: cover;
+  position: relative;
+}
+
+.cards-container .badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  border-radius: 4px;
+  z-index: 2;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.cards-container .badge--hit {
+  background: rgba(139, 90, 43, 0.75);
+  border-color: rgba(212, 175, 55, 0.35);
+}
+
+.cards-container .badge--new {
+  background: rgba(34, 85, 60, 0.75);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.cards-container .badge--sale {
+  background: rgba(140, 35, 35, 0.75);
+  border-color: rgba(255, 200, 200, 0.2);
+}
+
+.cards-container .badge--recommend {
+  background: rgba(55, 48, 110, 0.75);
+  border-color: rgba(200, 190, 255, 0.2);
+}
+
+.cards-container .badge--popular {
+  background: rgba(100, 50, 30, 0.75);
+  border-color: rgba(230, 180, 120, 0.3);
+}
+
+.cards-container .product-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  text-align: left;
+  color: #edeaea;
+  width: 100%;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-top: 40px;
+}
+
+.cards-container .product-price {
+  font-size: 23px;
+  font-weight: 700;
+  color: #edeeee;
+  margin-bottom: 18px;
+  width: 100%;
+  text-align: left;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.cards-container .product-buttons {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 10px;
+  width: 100%;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 20px;
+  min-width: 0;
+}
+
+.cards-container .product-btn {
+  flex: 1 1 auto;
+  min-width: min-content;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.2s ease, transform 0.05s ease;
+  white-space: nowrap;
+}
+
+.cards-container .product-btn:hover {
+  opacity: 0.9;
+}
+
+.cards-container .product-btn.contact {
+  background: #4d2810;
+  color: #fff;
+  font-weight: 600;
+}
+
+.cards-container .product-btn.details {
+  background: transparent;
+  color: #f4f1f1;
+  border: 1px solid rgba(226, 227, 230, 0.8);
+}
+.card2-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+}
+
+.card2-modal-overlay .cards-container {
+  margin: 0;
+  max-width: 100%;
+}
+
+.card2-modal-overlay .product-card {
+  max-width: 100%;
+  animation: card2-modal-in 0.25s ease;
+}
+
+@keyframes card2-modal-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+
+
+

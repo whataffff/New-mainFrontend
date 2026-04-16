@@ -1,0 +1,52 @@
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  box-sizing: border-box;
+  padding: 0 10px;
+  width: 100%;
+}
+
+/* Описание каталога — на всю ширину контейнера */
+.container > div:first-child {
+  flex: 1 1 100%;
+  width: 100%;
+  min-width: 0;
+}
+
+/* Обёртка карточки — помещается в контейнер, не выходит за границы */
+.container > div:not(:first-child):not(.catalog-load-more-wrap) {
+  flex: 0 1 370px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.catalog-load-more-wrap {
+  flex: 1 1 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 850px) {
+  .container > div:not(:first-child):not(.catalog-load-more-wrap) {
+    flex: 0 1 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .container > div:not(:first-child):not(.catalog-load-more-wrap) .cards-container {
+    width: 90vw;
+    max-width: 90vw;
+  }
+
+  .container > div:not(:first-child):not(.catalog-load-more-wrap) .cards-container .product-card {
+    max-width: 100%;
+  }
+}

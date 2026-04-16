@@ -1,0 +1,14 @@
+/.DS_Store
+/.vscode
+/maket
+
+# dependencies and build
+**/node_modules
+**/.next
+**/out
+**/.pnp
+.pnp.*
+**/build
+.vercel
+*.tsbuildinfo
+next-env.d.ts

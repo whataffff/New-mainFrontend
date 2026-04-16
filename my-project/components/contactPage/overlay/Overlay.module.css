@@ -1,0 +1,47 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  backdrop-filter: blur(6px);
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay-message {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background: rgba(17, 17, 17, 0.92);
+  border: 1px solid rgba(232, 184, 109, 0.75); /* золото как у сайта */
+  padding: 28px 44px;
+  border-radius: 45px;
+
+  font-size: 24px;
+  font-weight: 700;
+  color: #f5f1f1;
+
+  box-shadow:
+    0 0 0 1px rgba(232, 184, 109, 0.15),
+    0 12px 40px rgba(0, 0, 0, 0.5);
+}
+
+.overlay-text {
+  line-height: 1.25;
+}
+
+.overlay-image {
+  object-fit: contain;
+  width: 120px;
+  height: 120px;
+  pointer-events: none;
+}

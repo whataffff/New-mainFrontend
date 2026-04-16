@@ -1,0 +1,50 @@
+.privacyPage {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 36px 20px 64px;
+  color: #f2f2f2;
+}
+
+.title {
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.2;
+  margin: 0 0 20px;
+}
+
+.intro {
+  margin: 0 0 18px;
+  color: #e0e0e0;
+  line-height: 1.65;
+}
+
+.section {
+  margin-top: 28px;
+}
+
+.sectionTitle {
+  font-size: clamp(20px, 3vw, 28px);
+  margin: 0 0 12px;
+}
+
+.text {
+  margin: 0 0 12px;
+  color: #e0e0e0;
+  line-height: 1.65;
+}
+
+.list {
+  margin: 0 0 14px;
+  padding-left: 20px;
+  color: #e0e0e0;
+}
+
+.list li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .privacyPage {
+    padding: 24px 14px 40px;
+  }
+}

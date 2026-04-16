@@ -1,0 +1,133 @@
+.about-section-title {
+  font-size: clamp(22px, 4vw, 28px);
+  font-weight: 700;
+  color: #fbfbfb;
+  margin: 0 0 28px;
+  text-align: center;
+}
+
+.about-works {
+  padding: 48px 20px 56px;
+  background: rgb(32, 30, 30);
+}
+
+.about-works__inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-slider {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+  border: 0.5px solid whitesmoke;
+  background: transparent;
+}
+
+.about-slider__track {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: transparent;
+}
+
+.about-slider__slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: 1s ease-in-out;
+}
+
+.about-slider__slide_active {
+  opacity: 1;
+  pointer-events: auto;
+  position: relative;
+}
+
+.about-slider__image-wrap {
+  max-width: 100%;
+  height: 500px;
+}
+
+.about-slider__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-slider__caption {
+  padding: 20px 24px;
+}
+
+.about-slider__caption-title {
+  font-size: 21px;
+  font-weight: 700;
+  color: #fcfcfc;
+  margin: 0 0 6px;
+}
+
+.about-slider__caption-desc {
+  font-size: 18px;
+  color: #fffdfd;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.about-slider__btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95);
+  color: #b0b8c6;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.about-slider__btn:hover {
+  background: #fff;
+  transform: translateY(-50%) scale(1.05);
+}
+
+.about-slider__btn_prev {
+  left: 16px;
+}
+
+.about-slider__btn_next {
+  right: 16px;
+}
+
+@media (max-width: 768px) {
+  .about-slider__btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .about-slider__btn_prev {
+    left: 8px;
+  }
+
+  .about-slider__btn_next {
+    right: 8px;
+  }
+}
+
+@media(max-width:480px) {
+  .about-slider__image-wrap {
+    height: 300px;
+  }
+  .about-slider__caption-title{
+    font-size: 17px;
+  }
+  .about-slider__caption-desc{
+    font-size: 13px;
+  }
+}

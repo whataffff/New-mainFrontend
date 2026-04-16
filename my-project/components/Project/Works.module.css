@@ -1,0 +1,125 @@
+.block1__wrap {
+  position: relative;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  min-height: 600px;
+  background-image: url("./works.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  border-radius: 35px;
+  margin-top: 40px;
+}
+
+.block1__wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.65) 0%,
+    rgba(0, 0, 0, 0.25) 40%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.block1__left {
+  position: relative;
+  z-index: 1;
+  flex: 0 1 100%;
+  max-width: 580px;
+  padding: 48px 40px 56px;
+}
+
+.block1__title {
+  font-size: clamp(22px, 4vw, 32px);
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+  margin: 0 0 16px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+}
+
+.block1__description {
+  font-size: clamp(14px, 2vw, 15px);
+  color: rgba(255, 255, 255, 0.92);
+  letter-spacing: 0.01em;
+  line-height: 1.5;
+  margin: 0 0 24px;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.block1__button {
+  display: inline-block;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a;
+  background: linear-gradient(
+    135deg,
+    #d4af37 0%,
+    #f0d875 35%,
+    #c9a227 70%,
+    #b8860b 100%
+  );
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(212, 175, 55, 0.45);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.block1__button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(212, 175, 55, 0.55);
+}
+
+.block1__button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .block1__wrap {
+    min-height: 480px;
+    align-items: flex-end;
+    margin-top: 24px;
+  }
+
+  .block1__left {
+    max-width: 100%;
+    padding: 32px 20px 40px;
+  }
+
+  .block1__title {
+    margin-bottom: 12px;
+  }
+
+  .block1__description {
+    margin-bottom: 20px;
+  }
+
+  .block1__button {
+    width: 90%;
+    max-width: 280px;
+    text-align: center;
+    padding: 8px 15px;
+  }
+  
+}
+
+@media (max-width: 480px) {
+  .block1__wrap {
+    min-height: 400px;
+    margin-top: 18px;
+  }
+
+  .block1__left {
+    padding: 24px 16px 32px;
+  }
+}
